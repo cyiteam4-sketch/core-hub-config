@@ -544,6 +544,14 @@
       "url": "https://corehubgames-happywheels.surge.sh/",
       "status": "online",
       "message": "Working! - NEW!!"
+    },
+    {
+      "id": "cross-save-system",
+      "name": "🔄 Cross Save System",
+      "category": "🧩 Utility",
+      "url": "",
+      "status": "down",
+      "message": "Built and awaiting release in a future update."
     }
   ]
 }
